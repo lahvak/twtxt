@@ -117,3 +117,4 @@
 2026-10-30T19:44:12-04:00	cxxxxxxxbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbx
 2026-11-17T16:47:29-05:00	https://denikalarm.cz/2026/11/proc-jsem-nesla-na-letnou/
 2026-12-13T09:51:22-05:00	https://denikreferendum.cz/clanek/239706-ustecke-cinoherni-studio-nas-usvedcilo-z-normalizace
+2026-12-17T12:11:50-05:00	https://www.hildesheimer-allgemeine.de/meldung/nun-erinnert-ein-platz-in-hildesheim-an-den-beruehmten-begruender-des-gypsy-jazz.html
